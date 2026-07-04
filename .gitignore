@@ -1,0 +1,22 @@
+node_modules/
+package-lock.json
+
+# Variables de entorno
+.env
+.env.test
+*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Jest
+coverage/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
